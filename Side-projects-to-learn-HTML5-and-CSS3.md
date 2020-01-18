@@ -1,0 +1,1 @@
+[side project of HTML CSS kakao clone project](https://codesandbox.io/s/blueprint-gnt6y)
