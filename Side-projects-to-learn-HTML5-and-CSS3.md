@@ -1,1 +1,1 @@
-[side project of HTML CSS kakao clone project](https://codesandbox.io/s/blueprint-gnt6y)
+[side project of HTML CSS kakao clone project DAY:12](https://codesandbox.io/s/blueprint-gnt6y)
